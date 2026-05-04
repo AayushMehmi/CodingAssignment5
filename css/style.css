@@ -1,0 +1,25 @@
+* {box-sizing: border-box;}
+body {background-color: #f2efe6; color: #2f2f2f; font-family: 'Playfair Display', serif; margin: 0;}
+.container {width: 95%; margin: auto;}
+#header {width: 100%; background-color: #3c5a40; color: white; text-align: center; padding: 25px; margin-top: 15px;}
+.row {width: 100%; display: flex; margin-top: 15px;}
+.links {width: 20%; background-color: #d9c6a5; padding: 15px; margin-right: 10px;}
+.main {width: 50%; background-color: #fffaf0; padding: 15px; margin-right: 10px;}
+.side {width: 30%; background-color: #d9c6a5; padding: 15px;}
+.column {width: 33.3%; background-color: #fffaf0; padding: 15px; margin-right: 10px;}
+.column:last-child {margin-right: 0;}
+#footer {width: 100%; background-color: #3c5a40; color: white; text-align: center; padding: 15px; margin-top: 15px; margin-bottom: 15px;}
+h1 {font-size: 36px; letter-spacing: 2px;}
+h2 {color: #3c5a40; text-align: center;}
+h3 {color: #8a5a2b;}
+p {font-size: 16px; line-height: 1.5;}
+li {line-height: 1.6;}
+a {color: #3c5a40; font-weight: bold;}
+figure {text-align: center; margin: 10px;}
+img {border-radius: 12px; max-width: 100%;}
+figcaption {font-size: 13px; color: #5c5c5c;}
+span {font-weight: bold;}
+fieldset {border: 2px solid #8a5a2b; padding: 10px; margin-bottom: 15px;}
+legend {color: #3c5a40; font-weight: bold;}
+input {margin: 6px; padding: 5px;}
+.rate {text-decoration: underline;}
